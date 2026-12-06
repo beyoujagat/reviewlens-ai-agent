@@ -1,0 +1,39 @@
+{
+  "google_docs": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": ["-y", "<your-google-docs-mcp-server>"],
+    "tools": {
+      "create_doc": {
+        "name": "create_document",
+        "title_arg": "title",
+        "content_arg": "content"
+      },
+      "update_doc": {
+        "name": "update_document",
+        "doc_id_arg": "documentId",
+        "content_arg": "content"
+      }
+    },
+    "response_fields": {
+      "doc_id": "documentId",
+      "doc_url": "url"
+    }
+  },
+  "gmail": {
+    "transport": "stdio",
+    "command": "npx",
+    "args": ["-y", "<your-gmail-mcp-server>"],
+    "tools": {
+      "create_draft": {
+        "name": "create_draft",
+        "to_arg": "to",
+        "subject_arg": "subject",
+        "body_arg": "body"
+      }
+    },
+    "response_fields": {
+      "draft_id": "id"
+    }
+  }
+}

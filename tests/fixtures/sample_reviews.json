@@ -1,0 +1,369 @@
+[
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": null,
+    "text": "My KYC verification has been stuck on video step for 6 days with no status update.",
+    "date": "2026-12-03",
+    "userName": "Synthetic User 01",
+    "device": "Pixel 7",
+    "reviewId": "gp:fake-id-001"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "Re-KYC loop",
+    "text": "Keeps asking for PAN and Aadhaar eSign again after completing onboarding.",
+    "date": "2026-12-01"
+  },
+  {
+    "store": "play_store",
+    "rating": 5,
+    "title": "Smooth onboarding",
+    "text": "Opened my demat account in under ten minutes with DigiLocker KYC.",
+    "date": "2026-11-28"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "KYC rejected without reason",
+    "text": "Selfie failed three times even in daylight and support ticket gave a canned reply.",
+    "date": "2026-11-24"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "Nominee update stuck",
+    "text": "Added nominee during account setup but Aadhaar OTP verification keeps timing out.",
+    "date": "2026-11-19"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Account activation delayed",
+    "text": "Submitted bank proof and PAN ABCDE1234F a week ago, still shows under review.",
+    "date": "2026-11-14"
+  },
+  {
+    "store": "play_store",
+    "rating": 4,
+    "title": "Fast verification",
+    "text": "KYC completed the same evening and my first SIP started smoothly.",
+    "date": "2026-11-08"
+  },
+  {
+    "store": "app_store",
+    "rating": 1,
+    "title": "Bank link fails",
+    "text": "Cannot complete penny drop step during onboarding with my secondary savings account.",
+    "date": "2026-10-30"
+  },
+  {
+    "store": "play_store",
+    "rating": 2,
+    "title": "Segment activation slow",
+    "text": "F&O segment activation requires uploading 6 months statement repeatedly.",
+    "date": "2026-10-18"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "KYC help needed",
+    "text": "Email me at rahul.test@gmail.com because KYC portal keeps throwing unknown error.",
+    "date": "2026-10-05"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "UPI autopay failed",
+    "text": "UPI mandate for my ₹1,500 monthly SIP failed twice while money was debited.",
+    "date": "2026-12-04"
+  },
+  {
+    "store": "app_store",
+    "rating": 1,
+    "title": "Money deducted not credited",
+    "text": "Added funds via UPI for IPO application, amount debited from bank but wallet shows zero.",
+    "date": "2026-12-02"
+  },
+  {
+    "store": "play_store",
+    "rating": 2,
+    "title": "UPI mandate delay",
+    "text": "Paise kat gaye UPI se rahul@okaxis par abhi tak balance update nahi hua 😡",
+    "date": "2026-11-29"
+  },
+  {
+    "store": "play_store",
+    "rating": 4,
+    "title": "Easy SIP payments",
+    "text": "Autopay via UPI works reliably every month for my index fund SIP.",
+    "date": "2026-11-25"
+  },
+  {
+    "store": "app_store",
+    "rating": 1,
+    "title": "Netbanking timeout",
+    "text": "Netbanking redirect hangs on confirmation screen when adding funds before market open.",
+    "date": "2026-11-20"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Double debit issue",
+    "text": "Call me on +91 9876543210, ₹1,500 SIP got debited twice on the same date.",
+    "date": "2026-11-15"
+  },
+  {
+    "store": "play_store",
+    "rating": 3,
+    "title": "UPI QR glitch",
+    "text": "Had to retry UPI payment three times before the mutual fund lumpsum order went through.",
+    "date": "2026-11-05"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "IPO mandate pending",
+    "text": "Approved the IPO UPI mandate in my bank app yet Groww still shows pending approval.",
+    "date": "2026-10-27"
+  },
+  {
+    "store": "play_store",
+    "rating": 5,
+    "title": "Quick fund add",
+    "text": "Instant UPI deposit reflects in wallet within seconds during trading hours.",
+    "date": "2026-10-14"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "SIP autopay skipped",
+    "text": "Sufficient balance was in account yet scheduled SIP mandate skipped without alert.",
+    "date": "2026-09-29"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Chart freeze at open",
+    "text": "Live candlestick charts froze at 9:15 AM and my limit order failed to execute.",
+    "date": "2026-12-03"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "Delayed order status",
+    "text": "Placed a market buy order at open and status stayed pending for forty seconds.",
+    "date": "2026-11-30"
+  },
+  {
+    "store": "play_store",
+    "rating": 5,
+    "title": "Clean stock interface",
+    "text": "Order placement and watchlist switching feel clean and beginner friendly.",
+    "date": "2026-11-26"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Option chain lag",
+    "text": "Option chain quotes lag behind NSE spot price during expiry afternoon volatility.",
+    "date": "2026-11-18"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "GTT order missing edits",
+    "text": "Cannot modify trigger price on an active GTT order without cancelling and recreating it.",
+    "date": "2026-11-11"
+  },
+  {
+    "store": "play_store",
+    "rating": 4,
+    "title": "Good for mutual funds",
+    "text": "Mutual fund tracking and XIRR breakdown work really well for long term investing.",
+    "date": "2026-11-02"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Stop loss skipped",
+    "text": "Stop loss order did not trigger cleanly during sharp morning dip on midcap stock.",
+    "date": "2026-10-22"
+  },
+  {
+    "store": "app_store",
+    "rating": 3,
+    "title": "Missing indicator presets",
+    "text": "Chart indicators reset every time I switch between timeframes on iPhone.",
+    "date": "2026-10-10"
+  },
+  {
+    "store": "play_store",
+    "rating": 5,
+    "title": "IPO apply is easy",
+    "text": "Applying for IPO and checking allotment status takes less than a minute.",
+    "date": "2026-09-25"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Withdrawal stuck T+1",
+    "text": "Sold shares three days ago under T+1 settlement and withdrawal is still locked.",
+    "date": "2026-12-04"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "Slow bank payout",
+    "text": "Requested wallet withdrawal on Monday morning and money reached bank Wednesday evening.",
+    "date": "2026-11-27"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Redemption delayed",
+    "text": "Liquid mutual fund redemption took four working days instead of instant payout.",
+    "date": "2026-11-21"
+  },
+  {
+    "store": "play_store",
+    "rating": 4,
+    "title": "Reliable payouts",
+    "text": "Stock sale proceeds settled on T+1 and bank transfer arrived same afternoon.",
+    "date": "2026-11-12"
+  },
+  {
+    "store": "app_store",
+    "rating": 1,
+    "title": "Withdrawable balance wrong",
+    "text": "Available to withdraw balance shows zero even though unsettled margin cleared yesterday.",
+    "date": "2026-10-31"
+  },
+  {
+    "store": "play_store",
+    "rating": 2,
+    "title": "Confusing payout cutoff",
+    "text": "Cutoff timing for same-day withdrawal is unclear inside the wallet screen.",
+    "date": "2026-10-16"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Blocked payout",
+    "text": "Withdrawal failed twice with generic bank error despite verified primary account.",
+    "date": "2026-10-03"
+  },
+  {
+    "store": "app_store",
+    "rating": 3,
+    "title": "Partial settlement clear",
+    "text": "Only 80% of sell proceeds were available for immediate withdrawal after market close.",
+    "date": "2026-09-20"
+  },
+  {
+    "store": "play_store",
+    "rating": 2,
+    "title": "Capital gains PDF broken",
+    "text": "Downloading annual capital gains statement PDF crashes the app on Android 14.",
+    "date": "2026-12-01"
+  },
+  {
+    "store": "app_store",
+    "rating": 3,
+    "title": "P&L report mismatch",
+    "text": "Tax P&L download misses dividend breakdown and takes forever to email.",
+    "date": "2026-11-22"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "App crashes on portfolio",
+    "text": "App freezes and restarts whenever I open my mutual fund holdings tab.",
+    "date": "2026-11-16"
+  },
+  {
+    "store": "play_store",
+    "rating": 4,
+    "title": "Useful tax reports",
+    "text": "Consolidated tax statement makes filing ITR much simpler than last year.",
+    "date": "2026-11-04"
+  },
+  {
+    "store": "app_store",
+    "rating": 1,
+    "title": "Biometric login loop",
+    "text": "Face ID prompt keeps looping after latest iOS update and forces PIN re-entry.",
+    "date": "2026-10-25"
+  },
+  {
+    "store": "play_store",
+    "rating": 2,
+    "title": "CAS import fails",
+    "text": "External mutual fund CAS import throws format error every time I upload PDF.",
+    "date": "2026-10-09"
+  },
+  {
+    "store": "play_store",
+    "rating": 5,
+    "title": "Best beginner app",
+    "text": "Simple portfolio dashboard and clear expense ratio details for every fund.",
+    "date": "2026-09-18"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "UPI autopay failed",
+    "text": "UPI mandate for my ₹1,500 monthly SIP failed twice while money was debited.",
+    "date": "2026-12-04"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Chart freeze at open",
+    "text": "Live candlestick charts froze at 9:15 AM and my limit order failed to execute.",
+    "date": "2026-12-03"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "Re-KYC loop",
+    "text": "Keeps asking for PAN and Aadhaar eSign again after completing onboarding.",
+    "date": "2026-12-01"
+  },
+  {
+    "store": "play_store",
+    "rating": 1,
+    "title": "Old KYC issue",
+    "text": "KYC took too long back in August before the recent update.",
+    "date": "2026-09-05"
+  },
+  {
+    "store": "app_store",
+    "rating": 2,
+    "title": "Old UPI failure",
+    "text": "UPI payment timed out in late August during NFO purchase.",
+    "date": "2026-08-30"
+  },
+  {
+    "store": "play_store",
+    "rating": 3,
+    "title": "Old chart bug",
+    "text": "Candles lagged slightly in August release on older phone.",
+    "date": "2026-08-26"
+  },
+  {
+    "store": "play_store",
+    "rating": 4,
+    "title": "Old smooth SIP",
+    "text": "Monthly SIP execution ran cleanly throughout August.",
+    "date": "2026-08-22"
+  },
+  {
+    "store": "app_store",
+    "rating": 1,
+    "title": "Old withdrawal lag",
+    "text": "August payout settled a day late after holiday.",
+    "date": "2026-08-18"
+  }
+]

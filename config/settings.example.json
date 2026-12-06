@@ -1,0 +1,32 @@
+{
+  "product": {
+    "name": "Groww",
+    "play_store_id": "com.nextbillion.groww",
+    "play_store_hl": "en_IN",
+    "app_store_id": "1404871703",
+    "app_store_country": "in"
+  },
+  "pipeline": {
+    "window_weeks": 12,
+    "max_themes": 5,
+    "top_themes": 3,
+    "quote_count": 3,
+    "action_count": 3,
+    "max_words": 250,
+    "target_draft_words": 220,
+    "batch_size": 20,
+    "taxonomy_sample_size": 60
+  },
+  "llm": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0.1,
+    "rpm_limit": 30,
+    "tpm_limit": 8000
+  },
+  "delivery": {
+    "doc_title_prefix": "Groww Weekly Review Pulse",
+    "existing_doc_id": null,
+    "recipient_alias": "me@example.com"
+  }
+}

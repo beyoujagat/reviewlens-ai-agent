@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: reviewlens-ai-backend
+    runtime: python
+    plan: free
+    autoDeploy: true
+    buildCommand: pip install -e .
+    startCommand: uvicorn src.api.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: GROQ_API_KEY
+        sync: false
+      - key: REVIEWLENS_RECIPIENT_ALIAS
+        sync: false
+      - key: MCP_SERVER_URL
+        value: https://google-workspace-mcp-xi.vercel.app/mcp
+      - key: MCP_AUTH_TOKEN
+        sync: false
+      - key: GOOGLE_DRIVE_FOLDER_ID
+        sync: false
+      - key: CORS_ORIGINS
+        value: http://localhost:3000
+      - key: CORS_ORIGIN_REGEX
+        value: https://.*\.vercel\.app
+      - key: REVIEWLENS_API_KEY
+        sync: false
