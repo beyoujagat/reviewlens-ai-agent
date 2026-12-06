@@ -7,7 +7,7 @@ name = "reviewlens-ai-agent"
 version = "0.1.0"
 description = "Weekly Groww app review pulse pipeline with deterministic guardrails and MCP delivery"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11,<4.0"
 dependencies = [
     "pydantic>=2.7",
     "mcp>=1.0",
