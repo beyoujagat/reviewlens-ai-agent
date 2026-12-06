@@ -32,6 +32,9 @@ dev = [
 where = ["."]
 include = ["src*"]
 
+[tool.poetry]
+package-mode = false
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
